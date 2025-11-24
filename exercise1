@@ -1,0 +1,7 @@
+echo "# MyPostmanProject" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Olaff-DLG/MyPostmanProject.git
+git push -u origin main
